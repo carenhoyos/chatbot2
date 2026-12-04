@@ -5,8 +5,8 @@
   "scripts": {
     "dev": "node server.js",
     "start": "node server.js",
-    "build": "node --check server.js api/chat.js lib/buscar.js lib/cargar.js evaluar.mjs",
-    "lint": "node --check server.js api/chat.js lib/buscar.js lib/cargar.js evaluar.mjs",
+    "build": "node --check server.js api/chat.js lib/buscar.js lib/cargar.js lib/scoring.js lib/validation.js evaluar.mjs",
+    "lint": "node --check server.js api/chat.js lib/buscar.js lib/cargar.js lib/scoring.js lib/validation.js evaluar.mjs",
     "evaluar": "node evaluar.mjs"
   },
   "dependencies": {

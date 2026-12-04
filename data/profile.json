@@ -1,0 +1,58 @@
+{
+  "profile_id": "bm-itm-2024",
+  "full_title": "Ingeniera Biomédica — Recién Graduada",
+  "degree": "Ingeniería Biomédica",
+  "institution": "Instituto Tecnológico Metropolitano (ITM)",
+  "country": "Colombia",
+  "graduation_date": "2024-10",
+  "complementary_education": [
+    "Diplomado en Gestión Tecnológica en Salud"
+  ],
+  "languages": [
+    { "language": "Español", "level": "Nativo", "cefr": "Nativo" },
+    { "language": "Inglés", "level": "Avanzado", "cefr": "C1" }
+  ],
+  "experience_level": "Junior / Recién Graduada",
+  "years_experience": 0.5,
+  "accepts_entry_level": true,
+  "competencies": [
+    "Ingeniería clínica",
+    "Gestión de tecnología en salud",
+    "Ingeniería hospitalaria",
+    "Equipos y dispositivos médicos",
+    "Electromedicina",
+    "Investigación, desarrollo e innovación (I+D+i)",
+    "Biotecnología y biociencias",
+    "Procesamiento de señales biomédicas",
+    "EEG y electrofisiología",
+    "Inteligencia artificial y Machine Learning aplicado a salud",
+    "Análisis de datos clínicos",
+    "Diseño y modelado de dispositivos médicos",
+    "Gestión del ciclo de vida de dispositivos médicos",
+    "Normativa y calidad en tecnología sanitaria",
+    "Desarrollo de soluciones tecnológicas para el sector salud"
+  ],
+  "target_categories": [
+    "Becas y financiación académica",
+    "Pasantías e internships",
+    "Empleos Entry Level y Junior",
+    "Programas para recién graduados",
+    "Investigación y oportunidades académicas"
+  ],
+  "priority_countries": [
+    "Colombia",
+    "Latinoamérica",
+    "Estados Unidos",
+    "Canadá",
+    "Alemania",
+    "Suiza",
+    "Países Bajos",
+    "Reino Unido",
+    "España",
+    "Francia",
+    "Suecia",
+    "Dinamarca",
+    "Singapur",
+    "Australia"
+  ]
+}
